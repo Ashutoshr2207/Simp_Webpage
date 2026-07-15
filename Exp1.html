@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Heatwave Prediction</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffe5b4;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 400px;
+            margin: 60px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkred;
+        }
+
+        p {
+            text-align: center;
+            color: #555;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: darkred;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #b22222;
+        }
+
+        .result {
+            margin-top: 20px;
+            padding: 12px;
+            background: #fff3cd;
+            border-left: 5px solid orange;
+            border-radius: 5px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Heatwave Prediction</h1>
+
+        <p>Enter weather details to check heatwave risk.</p>
+
+        <form>
+
+            <label>Temperature (°C)</label>
+            <input type="number" placeholder="Enter temperature">
+
+            <label>Humidity (%)</label>
+            <input type="number" placeholder="Enter humidity">
+
+            <label>Wind Speed (km/h)</label>
+            <input type="number" placeholder="Enter wind speed">
+
+            <button type="submit">Predict</button>
+
+        </form>
+
+        <div class="result">
+            <strong>Prediction Result:</strong><br>
+            Heatwave Risk: <b>High</b>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
